@@ -1,0 +1,45 @@
+<section id="menu" class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-4">
+      Cardápio
+    </h2>
+
+    <p class="text-center text-gray-600 mb-10">
+      Marmitas saudáveis, práticas e cheias de sabor 🍃
+    </p>
+
+    <div
+    *ngFor="let c of cardapio"
+
+    class="bg-white rounded-2xl shadow-md hover:shadow-lg transition p-6 flex flex-col"
+    >
+    <img
+    [src]="c.imagem"
+    [alt]="c.nome"
+    class="rounded-xl mb-4 h-40 object-cover"
+    >
+
+    <h3 class="text-xl font-semibold text-gray-800 mb-2">
+      {{c.nome}}
+    </h3>
+
+    <p class="text-gray-600 text-sm mb-4">
+      {{c.descricao}}
+    </p>
+
+    <span class="text-lg font-bold text-gray-800">
+      R${{c.preco}}
+    </span>
+
+    <button
+      class="btn-outline-green mt-auto"
+      (click)="pedirAgora(c)"
+    >
+      Pedir agora
+    </button>
+    </div>
+
+
+  </div>
+
+</section>
