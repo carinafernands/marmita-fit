@@ -8,6 +8,7 @@ import { AboutModule } from '../about/about-module';
 import { BenefitsModule } from '../benefits/benefits-module';
 import { OptionsModule } from '../options/options-module';
 import { MenuModule } from '../menu/menu-module';
+import { ContactModule } from "../contact/contact-module";
 
 
 @NgModule({
@@ -21,7 +22,8 @@ import { MenuModule } from '../menu/menu-module';
     AboutModule,
     BenefitsModule,
     OptionsModule,
-    MenuModule
-  ]
+    MenuModule,
+    ContactModule
+]
 })
 export class TamplateModule { }
