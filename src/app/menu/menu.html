@@ -12,11 +12,15 @@
     *ngFor="let c of cardapio"
     class="bg-white rounded-2xl shadow-md hover:shadow-lg transition p-6 flex flex-col"
     >
-    <img
-      [src]="c.imagem"
+    <div class="relative h-44 w-full overflow-hidden rounded-xl mb-4 menu-img-wrapper">
+
+      <img
+      [src]="c.imagens[c.imagemAtual]"
       [alt]="c.nome"
-      class="rounded-xl mb-4 h-40 object-cover transition-all duration-700 ease-in-out"
-    >
+      class="menu-img"
+    />
+
+    </div>
 
     <h3 class="text-xl font-semibold text-gray-800 mb-2">
       {{c.nome}}
