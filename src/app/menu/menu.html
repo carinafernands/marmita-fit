@@ -10,13 +10,12 @@
 
     <div
     *ngFor="let c of cardapio"
-
     class="bg-white rounded-2xl shadow-md hover:shadow-lg transition p-6 flex flex-col"
     >
     <img
-    [src]="c.imagem"
-    [alt]="c.nome"
-    class="rounded-xl mb-4 h-40 object-cover"
+      [src]="c.imagem"
+      [alt]="c.nome"
+      class="rounded-xl mb-4 h-40 object-cover transition-all duration-700 ease-in-out"
     >
 
     <h3 class="text-xl font-semibold text-gray-800 mb-2">
@@ -31,12 +30,14 @@
       R${{c.preco}}
     </span>
 
-    <button
-      class="btn-outline-green mt-auto"
+   <div class="flex justify-center">
+     <button
+      class="btn-outline-green px-4 py-2 text-sm rounded-lg"
       (click)="pedirAgora(c)"
     >
       Pedir agora
     </button>
+   </div>
     </div>
 
 

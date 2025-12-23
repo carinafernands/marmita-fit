@@ -7,11 +7,12 @@ import { Menu } from './menu';
 
 @NgModule({
   declarations: [
-    Menu
+    
   ],
   imports: [
     CommonModule,
-    MenuRoutingModule
+    MenuRoutingModule,
+    Menu
   ],
   exports:[
     Menu
